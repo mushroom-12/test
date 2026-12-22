@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc2dd\ub2f9\uba85",
+  "text_fields": ["\uc2dd\ub2f9\uba85", "\ub300\ud45c\uba54\ub274", "\ud2b9\uc9d5", "\ucd94\ucc9c\uc0c1\ud669", "\uc704\uce58", "\uce74\ud14c\uace0\ub9ac"],
+  "numeric_fields": [],
+  "filter_fields": ["\uce74\ud14c\uace0\ub9ac", "\uc704\uce58", "\ucd94\ucc9c\uc0c1\ud669"],
+  "display_fields": ["\uc2dd\ub2f9\uba85", "\uce74\ud14c\uace0\ub9ac", "\uc704\uce58", "\ub300\ud45c\uba54\ub274", "\ud2b9\uc9d5", "\ucd94\ucc9c\uc0c1\ud669"],
+  "doc_summary": "\ud559\uad50 \uc548 \ud559\uc2dd\uacfc \ud559\uad50 \uc55e \uac00\uc131\ube44 \uc2dd\ub2f9\uc758 \uc704\uce58, \ub300\ud45c\uba54\ub274\uc640 \uac00\uaca9, \ud2b9\uc9d5, \ucd94\ucc9c \uc0c1\ud669\uc744 \uc815\ub9ac\ud55c \ubaa9\ub85d",
+  "default_top_k": 5,
+  "query_task": "Recommend campus and nearby budget restaurants based on category, location, menu, price, and situation.",
+  "slug": "haksik-mit-hakgyoap-gaseongbi-sikdang",
+  "document": "\ud559\uc2dd_\ubc0f_\ud559\uad50\uc55e_\uac00\uc131\ube44_\uc2dd\ub2f9.json",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}

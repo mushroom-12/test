@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc2dd\ub2f9\uba85",
+  "text_fields": ["\uc2dd\ub2f9\uba85", "\uce74\ud14c\uace0\ub9ac", "\ub300\ud45c\uba54\ub274", "\ubc30\ub2ec\ud301_\uc870\uac74", "\ud2b9\uc9d5", "\ucd94\ucc9c\uc0c1\ud669"],
+  "numeric_fields": ["\uc608\uc0c1\uac00\uaca9(\uc6d0)"],
+  "filter_fields": ["\uce74\ud14c\uace0\ub9ac", "\ub300\ud45c\uba54\ub274", "\ubc30\ub2ec\ud301_\uc870\uac74", "\ucd94\ucc9c\uc0c1\ud669"],
+  "display_fields": ["\uc2dd\ub2f9\uba85", "\uce74\ud14c\uace0\ub9ac", "\ub300\ud45c\uba54\ub274", "\uc608\uc0c1\uac00\uaca9(\uc6d0)", "\ubc30\ub2ec\ud301_\uc870\uac74", "\ud2b9\uc9d5", "\ucd94\ucc9c\uc0c1\ud669"],
+  "doc_summary": "\ubc30\ub2ec \ubc0f \ub4e0\ub4e0\ud55c \ud55c\ub07c\ub85c \uc88b\uc740 \uc2dd\ub2f9 \ubaa9\ub85d. \uc2dd\ub2f9\ubcc4 \uce74\ud14c\uace0\ub9ac, \ub300\ud45c\uba54\ub274, \uc608\uc0c1\uac00\uaca9, \ubc30\ub2ec\ud301 \uc870\uac74, \ud2b9\uc9d5, \ucd94\ucc9c\uc0c1\ud669\uc744 \ub2f4\uace0 \uc788\ub2e4.",
+  "default_top_k": 5,
+  "query_task": "Recommend restaurants for delivery or a hearty meal based on situation, category, price, and delivery fee conditions.",
+  "slug": "baedal-mit-deundeunhan-hankki-riseuteu",
+  "document": "\ubc30\ub2ec_\ubc0f_\ub4e0\ub4e0\ud55c_\ud55c\ub07c_\ub9ac\uc2a4\ud2b8.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
